@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #C9A96E;
+  --purple: #7B2D8B;
+  --pink: #E91E8C;
+}
+
+/* FullCalendar dark theme overrides */
+.fc {
+  --fc-border-color: #222;
+  --fc-button-bg-color: #C9A96E;
+  --fc-button-border-color: #C9A96E;
+  --fc-button-hover-bg-color: #b8944d;
+  --fc-button-hover-border-color: #b8944d;
+  --fc-button-active-bg-color: #a07f3a;
+  --fc-button-active-border-color: #a07f3a;
+  --fc-today-bg-color: rgba(201, 169, 110, 0.08);
+  --fc-page-bg-color: #0A0A0A;
+  --fc-neutral-bg-color: #111111;
+  --fc-list-event-hover-bg-color: #1a1a1a;
+  --fc-event-bg-color: #C9A96E;
+  --fc-event-border-color: #C9A96E;
+}
+
+.fc .fc-col-header-cell-cushion,
+.fc .fc-daygrid-day-number,
+.fc .fc-timegrid-slot-label-cushion {
+  color: #fff;
+}
+
+.fc .fc-scrollgrid {
+  border-color: #222;
+}
